@@ -1,0 +1,7 @@
+# Google Cloud Credentials
+ai/serviceAccountKey.json
+
+# Environment variables
+.env
+ai/.env
+ai/backend/.env
